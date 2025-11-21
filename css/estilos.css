@@ -1,0 +1,53 @@
+*{
+            margin:0;
+            padding:20px;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: wheat;
+            text-align: center;
+            margin:0px;
+            background-image: url("img/diseño.jpg");
+        }
+        .contador{
+            margin: 0 170px;
+            padding: 10px auto;
+        }
+        .title{
+            font-size: 85px;
+            margin-bottom: 20px;
+            color:black;
+        }
+        .text{
+            color:#fdbb2d;
+            font-size:50px;
+            margin-bottom:10px;
+        }
+        .Titulo{
+            border-radius: 30px;
+             font-size: 2.8rem;
+            margin-bottom: 15px;
+            text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5);
+            color:blue;
+            background: linear-gradient(45deg, pink,violet,purple,blue,black);
+        }
+        .nombre{
+            
+            margin-bottom: 15px;
+            text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.5);
+            color:rgb(109, 14, 30);
+            background: linear-gradient(45deg,  #fdbb2d, #b21f1f);
+            border-radius: 30px;
+        }
+        .incrementar{
+            font-size: 2.8rem;
+            border-radius: 10px;
+        }
+        .reset{
+            font-size: 2.8rem;
+            border-radius: 10px;
+        }
+        .disminuir{
+            font-size: 2.8rem;
+            border-radius: 10px;
+        }
